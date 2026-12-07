@@ -1,0 +1,20 @@
+{
+  "name": "opentelemetry_resourcedetector_docker",
+  "package": "opentelemetry-resourcedetector-docker",
+  "version": "1.0.0",
+  "title": "مكتبة opentelemetry_resourcedetector_docker — مكتبة opentelemetry_resourcedetector_docker للغة APL للغة APL",
+  "description": "مكتبة opentelemetry_resourcedetector_docker للغة APL. كلمات عربية للغة APL تلف حزمة opentelemetry_resourcedetector_docker.",
+  "entry": "opentelemetry_resourcedetector_docker_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "opentelemetry-resourcedetector-docker"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "opentelemetry_resourcedetector_docker"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-opentelemetry_resourcedetector_docker"
+}
